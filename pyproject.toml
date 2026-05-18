@@ -1,0 +1,21 @@
+[project]
+name = "goit-pyweb-hw-16"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Bomber99-debug",email = "andreyrybchenko16@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mongoengine (>=0.29.3,<0.30.0)",
+    "pymongo (>=4.17.0,<5.0.0)",
+    "redis (>=7.4.0,<8.0.0)",
+    "redis-lru (>=0.1.2,<0.2.0)",
+    "pika (>=1.4.0,<2.0.0)",
+    "faker (>=40.18.0,<41.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
