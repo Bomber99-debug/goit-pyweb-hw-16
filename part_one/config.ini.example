@@ -1,0 +1,8 @@
+[DEV_DB]
+USER=your_name
+PASSWORD=your_password
+DB_NAME=db_name
+HOST=host
+APP_NAME=app_name
+
+[PROD_DB]

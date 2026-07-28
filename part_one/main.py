@@ -24,7 +24,7 @@ def parse_command(user_input: str) -> tuple[str, str]:
 @cache
 def find_quotes_by_author_name(fullname: str) -> list[str]:
     """Шукає всі цитати автора за повним або скороченим ім'ям."""
-    author = Author.objects(fullname__regex=fullname).first()
+    author = Author.objects(fullname__iregex=fullname).first()
 
     if author is None:
         return [f"За ім'ям '{fullname}' нікого не знайдено."]
@@ -36,7 +36,7 @@ def find_quotes_by_author_name(fullname: str) -> list[str]:
 @cache
 def find_quotes_by_tag(tag: str) -> list[str]:
     """Шукає цитати за одним тегом або його частиною."""
-    quotes = Quote.objects(tags__regex=tag)
+    quotes = Quote.objects(tags__iregex=tag)
     return [quote.quote for quote in quotes]
 
 
